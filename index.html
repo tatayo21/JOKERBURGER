@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JOKERBURGER</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #111;
+      color: #fff;
+    }
+    header {
+      background-color: #d60000;
+      text-align: center;
+      padding: 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #222;
+      padding: 0.5rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #d60000;
+    }
+    section {
+      padding: 2rem;
+      text-align: center;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .menu-item {
+      background-color: #222;
+      border-radius: 10px;
+      padding: 1rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .menu-item:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #d60000;
+    }
+    .menu-item img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .boton-pedir {
+      background-color: #d60000;
+      border: none;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 10px;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+    .boton-pedir:hover {
+      background-color: #ff3333;
+      transform: scale(1.05);
+    }
+    footer {
+      background-color: #d60000;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍔 JOKERBURGER 🍔</h1>
+    <p>La hamburguesa que cambia el juego</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#menu">Menú</a>
+    <a href="#promos">Promos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Bienvenido a JOKERBURGER</h2>
+    <p>Donde cada bocado es una experiencia única. ¡Explora nuestro menú y descubre tu nueva hamburguesa favorita!</p>
+    <button class="boton-pedir">Pedir ahora 🍔</button>
+  </section>
+
+  <section id="menu">
+    <h2>🍟 Nuestro Menú</h2>
+    <div class="menu">
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Hamburguesa Clásica">
+        <h3>Clásica</h3>
+        <p>Carne 200g, queso cheddar, lechuga, tomate, cebolla y pan brioche.</p>
+        <button class="boton-pedir">Pedir ahora</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1606755962773-0c3b7eb693d2" alt="Joker Especial">
+        <h3>Joker Especial</h3>
+        <p>Doble carne, bacon crujiente, aros de cebolla y salsa secreta.</p>
+        <button class="boton-pedir">Pedir ahora</button>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1601050690597-df62e6f0b8f1" alt="Veggie Joker">
+        <h3>Veggie Joker</h3>
+        <p>Hamburguesa vegetal, aguacate, hojas verdes y alioli de ajo.</p>
+        <button class="boton-pedir">Pedir ahora</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="promos">
+    <h2>🔥 Promociones</h2>
+    <p>Martes Doble Joker: 2x1 en Joker Especial 🍔</p>
+    <p>Miércoles Veggie: 20% de descuento 🌱</p>
+    <p>Happy Hour: Papas + bebida (15:00-17:00) 🕒</p>
+  </section>
+
+  <section id="contacto">
+    <h2>📍 Contáctanos</h2>
+    <p><strong>Dirección:</strong> Calle Ficticia #123, Ciudad</p>
+    <p><strong>Teléfono:</strong> +57 300 000 0000</p>
+    <p><strong>Email:</strong> contacto@jokerburger.com</p>
+    <p><strong>Horario:</strong> Lunes a Domingo: 12:00-23:00</p>
+  </section>
+
+  <footer>
+    <p>© 2025 JOKERBURGER | Hecho con ❤️ para Programación Web</p>
+  </footer>
+</body>
+</html>
